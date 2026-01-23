@@ -1,4 +1,4 @@
-# streamlit_proyect7 Vehicle Ads Dashboard
+# Vehicle Ads Dashboard
 
 Aplicación web simple creada con Streamlit para explorar un dataset de anuncios de venta de autos.
 
