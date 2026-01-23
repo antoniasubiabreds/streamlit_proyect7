@@ -14,3 +14,10 @@ Los gráficos se generan al interactuar con botones o casillas de verificación.
 - Pandas  
 - Plotly  
 - Streamlit  
+
+## Aplicación en línea
+La aplicación está desplegada en Render y puede accederse desde el siguiente enlace:
+
+https://streamlit-proyect7.onrender.com/
+
+
